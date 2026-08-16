@@ -33,6 +33,6 @@ class PepParsePipeline:
             newline='',
         ) as file:
             writer = csv.writer(file)
-            writer.writerow(['Статус', 'Количество'])
+            writer.writerow(('Статус', 'Количество'))
             writer.writerows(self.statuses.items())
-            writer.writerow(['Total', total])
+            writer.writerow(('Total', total))
